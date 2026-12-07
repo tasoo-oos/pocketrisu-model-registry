@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "hash": "edce21ab6803f03a08bf9dad7e0a72255acd450b3dc2cfbb82a95b595ef7557e",
+  "hash": "356a03b896b3b5bc656d07e2606569ed7fe65c3d8ac2260b8a96bef85d57baee",
   "baseProviders": [
     {
       "id": "anthropic-compatible",
@@ -100,7 +100,7 @@
     {
       "id": "vertex-gemini-native",
       "url": "base-providers/vertex-gemini-native.json",
-      "hash": "e3f6c57cb4d8093323cf241b5ec1d5e1fe97eabaf06300eae5c4576d64b054bd"
+      "hash": "2d727159f0cada6a57ee62da776c50559cd07f24590218de3a77dd1fdba2f0e4"
     },
     {
       "id": "vertex-openai",
@@ -1977,87 +1977,87 @@
     {
       "id": "vertex-gemini-native:flash",
       "url": "profiles/vertex-gemini-native/flash.json",
-      "hash": "235b65f0236c77713cf0df35df3582fc0d301f40ed28e8ae6a416a7429da46e6"
+      "hash": "8238535231b176264bfaebcf07a63d842c63482aabb82912be11fbcf41ea2044"
     },
     {
       "id": "vertex-gemini-native:gemini-25-flash-lite",
       "url": "profiles/vertex-gemini-native/gemini-25-flash-lite.json",
-      "hash": "96ac62c58a6e6b693f32cfd7232f5897dd62f429fdbab8ab5885e63e62a3d80e"
+      "hash": "1f4bce8a7a5fd741e7f459de0ebf332d7874090868ebff0a1c8a73f667e01648"
     },
     {
       "id": "vertex-gemini-native:gemini-25-flash",
       "url": "profiles/vertex-gemini-native/gemini-25-flash.json",
-      "hash": "b2a9cb56464cead22a13963cc9de886ddedb9f8765296930a735ffa95bc59a27"
+      "hash": "5b765289a77ddee8632eb3ad5ee82c0b90096eebcfb584355644e79b96c4e601"
     },
     {
       "id": "vertex-gemini-native:gemini-25-pro",
       "url": "profiles/vertex-gemini-native/gemini-25-pro.json",
-      "hash": "5f42059f3bab736d9b83de78a31a036d5077ee72df03e07a477ceeec6e582ef0"
+      "hash": "e74799ab6ac0a7660b62de3ab626652b5d390e0b6456645034b386ffffcd79bf"
     },
     {
       "id": "vertex-gemini-native:gemini-3-flash",
       "url": "profiles/vertex-gemini-native/gemini-3-flash.json",
-      "hash": "d899991a0cd756ec15a2081097f6c77992ddddc335d39878d82b567b3706985f"
+      "hash": "69d2a46e5b52e7ee6b14352ddcf62db328bf7ff7198003bf022c975f128cb7f7"
     },
     {
       "id": "vertex-gemini-native:gemini-31-flash-lite",
       "url": "profiles/vertex-gemini-native/gemini-31-flash-lite.json",
-      "hash": "13fb52e0146b6586b283ec91a457f0bb9d98587467c1646b96e0f5d6651586d3"
+      "hash": "520fa613433f007525d23fdc8e085fe32bf821b59f7d1bfd2765a737aa166d0a"
     },
     {
       "id": "vertex-gemini-native:gemini-31-pro",
       "url": "profiles/vertex-gemini-native/gemini-31-pro.json",
-      "hash": "aaf4739adf8ed03d8202c22ce7f1325a6405e417964bc43117b9e0355d8840e1"
+      "hash": "8592d1fe71e2522ff9aa9d90a4ac5ea5090791913d03e4bb0c961dacc06ed275"
     },
     {
       "id": "vertex-gemini-native:gemini-35-flash-lite",
       "url": "profiles/vertex-gemini-native/gemini-35-flash-lite.json",
-      "hash": "9345638172aee2bd43af732c975cf7f69958b9b3c35fe3c8419bbd0ab43c0c47"
+      "hash": "0ee93113222b7776210329a85d8d72a4b623a20fe2e4001bd29f846a2e2f1973"
     },
     {
       "id": "vertex-gemini-native:gemini-35-flash",
       "url": "profiles/vertex-gemini-native/gemini-35-flash.json",
-      "hash": "f49c86b57de26725f6361874c334d2b652a3ae5c51db9bf435974a51913b8fda"
+      "hash": "c06eed86ab8a6f7ef71a0e9dc75400a374b7578e971d14b730085b71bce90db6"
     },
     {
       "id": "vertex-gemini-native:gemini-36-flash",
       "url": "profiles/vertex-gemini-native/gemini-36-flash.json",
-      "hash": "5ed7e26ae855bfa81e24bfc6501960139c0392f3984f75b1f2e970a9a8d311ce"
+      "hash": "aa46cea6d4dcd8f13649d59b0c1bd8c3751536efb69d9131c806a53fc72760c3"
     },
     {
       "id": "vertex-gemini-native:gemini-37-flash",
       "url": "profiles/vertex-gemini-native/gemini-37-flash.json",
-      "hash": "84fe6f66e16a18ae144605f834a6d9a6151950e1475a3eb542c4b57a63e81b93"
+      "hash": "1e557d53329aa1b01f0146cc9ab2c5202c4e1b8c75f7eeba55a5de9bdee59fe1"
     },
     {
       "id": "vertex-gemini-native:gemini-38-flash",
       "url": "profiles/vertex-gemini-native/gemini-38-flash.json",
-      "hash": "87314f3b3fabe4f871f3cf56e36af2f36abaffed4fedd43d42e0f36b74cb4a03"
+      "hash": "647bfa7d8c72cbcbea09158f99ca60299686066b963ca3b875f59cbf81d1cf42"
     },
     {
       "id": "vertex-gemini-native:gemini-4-argon",
       "url": "profiles/vertex-gemini-native/gemini-4-argon.json",
-      "hash": "153511c3c520d73b0d9078a3895788702fd3500f048cc614548e004d587fdcf5"
+      "hash": "df872d5c565abcc702d25becdc43b54e47c0345aeee701337f5f8db720751bd2"
     },
     {
       "id": "vertex-gemini-native:gemini-4-carbon",
       "url": "profiles/vertex-gemini-native/gemini-4-carbon.json",
-      "hash": "ad7fe8282aed5527121d65c952e81b7eb288a4cbf3c643a15279c9268f893639"
+      "hash": "e529b8497983d4137b2305fcfba9b9f14f6866a664c66276e2ef46e929937616"
     },
     {
       "id": "vertex-gemini-native:gemini-4-hydrogen",
       "url": "profiles/vertex-gemini-native/gemini-4-hydrogen.json",
-      "hash": "ffa198da75c00f02e7ae747e87eb5328de6eb79ac2f10cc8384201f7da56fb53"
+      "hash": "40f1c8b48c8611863e41f2ae37134244c40b2e06ef002fe99abbf22856570bd3"
     },
     {
       "id": "vertex-gemini-native:gemini-4-neon",
       "url": "profiles/vertex-gemini-native/gemini-4-neon.json",
-      "hash": "e01a7ffcc3f79c30b3c3450bdc47d54215dfa9de9f0692e56e655f9d102362eb"
+      "hash": "e49e88ef5a7a47ece38ac270828a584f051a0b3ca9014cd6c84516e9670ce7c4"
     },
     {
       "id": "vertex-gemini-native:pro",
       "url": "profiles/vertex-gemini-native/pro.json",
-      "hash": "1ed1cb71d120cd587c561603e24b513184ec7c19fc507ff71b5f1d1a30bf206f"
+      "hash": "b7001837aacb568fa8fb27e261799ce8df762fc9cc852976d322925ac9de8d19"
     },
     {
       "id": "vertex-openai:standard",
