@@ -1,7 +1,7 @@
 {
   "id": "anthropic:opus-41",
-  "version": 2,
-  "updatedAt": 1784964391000,
+  "version": 3,
+  "updatedAt": 1796645661777,
   "displayName": "Claude Opus 4.1",
   "displayNameI18n": {
     "ko": "Claude Opus 4.1"
@@ -151,6 +151,10 @@
         {
           "value": "standard_only",
           "label": "Standard only"
+        },
+        {
+          "value": "batch",
+          "label": "Batch"
         }
       ],
       "mapsTo": {

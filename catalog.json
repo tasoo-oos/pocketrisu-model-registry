@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "hash": "918d2ef1363fae22761f835f6cf31f0377e30009cfbb5b43442c6ce8877838f3",
+  "hash": "edce21ab6803f03a08bf9dad7e0a72255acd450b3dc2cfbb82a95b595ef7557e",
   "baseProviders": {
     "anthropic-compatible": {
       "id": "anthropic-compatible",
@@ -5836,8 +5836,8 @@
   "profiles": {
     "anthropic:fable-5": {
       "id": "anthropic:fable-5",
-      "version": 2,
-      "updatedAt": 1792577393000,
+      "version": 3,
+      "updatedAt": 1796645661777,
       "displayName": "Claude Fable 5",
       "displayNameI18n": {
         "ko": "Claude Fable 5"
@@ -5990,6 +5990,10 @@
             {
               "value": "standard_only",
               "label": "Standard only"
+            },
+            {
+              "value": "batch",
+              "label": "Batch"
             }
           ],
           "mapsTo": {
@@ -6135,8 +6139,8 @@
     },
     "anthropic:fable-51": {
       "id": "anthropic:fable-51",
-      "version": 2,
-      "updatedAt": 1792577393000,
+      "version": 3,
+      "updatedAt": 1796645661777,
       "displayName": "Claude Fable 5.1",
       "displayNameI18n": {
         "ko": "Claude Fable 5.1"
@@ -6289,6 +6293,10 @@
             {
               "value": "standard_only",
               "label": "Standard only"
+            },
+            {
+              "value": "batch",
+              "label": "Batch"
             }
           ],
           "mapsTo": {
@@ -6434,8 +6442,8 @@
     },
     "anthropic:fable-52": {
       "id": "anthropic:fable-52",
-      "version": 1,
-      "updatedAt": 1795078641125,
+      "version": 2,
+      "updatedAt": 1796645661777,
       "displayName": "Claude Fable 5.2",
       "displayNameI18n": {
         "ko": "Claude Fable 5.2"
@@ -6588,6 +6596,10 @@
             {
               "value": "standard_only",
               "label": "Standard only"
+            },
+            {
+              "value": "batch",
+              "label": "Batch"
             }
           ],
           "mapsTo": {
@@ -6734,8 +6746,8 @@
     },
     "anthropic:haiku-45": {
       "id": "anthropic:haiku-45",
-      "version": 1,
-      "updatedAt": 1780592606461,
+      "version": 2,
+      "updatedAt": 1796645661777,
       "displayName": "Claude Haiku 4.5",
       "displayNameI18n": {
         "ko": "Claude Haiku 4.5"
@@ -6885,6 +6897,10 @@
             {
               "value": "standard_only",
               "label": "Standard only"
+            },
+            {
+              "value": "batch",
+              "label": "Batch"
             }
           ],
           "mapsTo": {
@@ -7055,8 +7071,8 @@
     },
     "anthropic:haiku-55": {
       "id": "anthropic:haiku-55",
-      "version": 2,
-      "updatedAt": 1792577393000,
+      "version": 3,
+      "updatedAt": 1796645661777,
       "displayName": "Claude Haiku 5.5",
       "displayNameI18n": {
         "ko": "Claude Haiku 5.5"
@@ -7204,6 +7220,10 @@
             {
               "value": "standard_only",
               "label": "Standard only"
+            },
+            {
+              "value": "batch",
+              "label": "Batch"
             }
           ],
           "mapsTo": {
@@ -7349,8 +7369,8 @@
     },
     "anthropic:opus-4": {
       "id": "anthropic:opus-4",
-      "version": 2,
-      "updatedAt": 1786685377000,
+      "version": 3,
+      "updatedAt": 1796645661777,
       "displayName": "Claude Opus 4",
       "displayNameI18n": {
         "ko": "Claude Opus 4"
@@ -7500,6 +7520,10 @@
             {
               "value": "standard_only",
               "label": "Standard only"
+            },
+            {
+              "value": "batch",
+              "label": "Batch"
             }
           ],
           "mapsTo": {
@@ -7670,8 +7694,8 @@
     },
     "anthropic:opus-41": {
       "id": "anthropic:opus-41",
-      "version": 2,
-      "updatedAt": 1784964391000,
+      "version": 3,
+      "updatedAt": 1796645661777,
       "displayName": "Claude Opus 4.1",
       "displayNameI18n": {
         "ko": "Claude Opus 4.1"
@@ -7821,6 +7845,10 @@
             {
               "value": "standard_only",
               "label": "Standard only"
+            },
+            {
+              "value": "batch",
+              "label": "Batch"
             }
           ],
           "mapsTo": {
@@ -7994,8 +8022,8 @@
     },
     "anthropic:opus-45": {
       "id": "anthropic:opus-45",
-      "version": 3,
-      "updatedAt": 1797075345920,
+      "version": 4,
+      "updatedAt": 1797095933120,
       "displayName": "Claude Opus 4.5",
       "displayNameI18n": {
         "ko": "Claude Opus 4.5"
@@ -8124,6 +8152,10 @@
             {
               "value": "standard_only",
               "label": "Standard only"
+            },
+            {
+              "value": "batch",
+              "label": "Batch"
             }
           ],
           "mapsTo": {
@@ -8278,8 +8310,8 @@
     },
     "anthropic:opus-46": {
       "id": "anthropic:opus-46",
-      "version": 2,
-      "updatedAt": 1784964391000,
+      "version": 3,
+      "updatedAt": 1796645661777,
       "displayName": "Claude Opus 4.6",
       "displayNameI18n": {
         "ko": "Claude Opus 4.6"
@@ -8399,6 +8431,10 @@
             {
               "value": "standard_only",
               "label": "Standard only"
+            },
+            {
+              "value": "batch",
+              "label": "Batch"
             }
           ],
           "mapsTo": {
@@ -8536,8 +8572,8 @@
     },
     "anthropic:opus-47": {
       "id": "anthropic:opus-47",
-      "version": 4,
-      "updatedAt": 1792577393000,
+      "version": 5,
+      "updatedAt": 1796645661777,
       "displayName": "Claude Opus 4.7",
       "displayNameI18n": {
         "ko": "Claude Opus 4.7"
@@ -8685,6 +8721,10 @@
             {
               "value": "standard_only",
               "label": "Standard only"
+            },
+            {
+              "value": "batch",
+              "label": "Batch"
             }
           ],
           "mapsTo": {
@@ -8830,8 +8870,8 @@
     },
     "anthropic:opus-48": {
       "id": "anthropic:opus-48",
-      "version": 3,
-      "updatedAt": 1792577393000,
+      "version": 4,
+      "updatedAt": 1796645661777,
       "displayName": "Claude Opus 4.8",
       "displayNameI18n": {
         "ko": "Claude Opus 4.8"
@@ -8979,6 +9019,10 @@
             {
               "value": "standard_only",
               "label": "Standard only"
+            },
+            {
+              "value": "batch",
+              "label": "Batch"
             }
           ],
           "mapsTo": {
@@ -9124,8 +9168,8 @@
     },
     "anthropic:opus-5": {
       "id": "anthropic:opus-5",
-      "version": 2,
-      "updatedAt": 1792577393000,
+      "version": 3,
+      "updatedAt": 1796645661777,
       "displayName": "Claude Opus 5",
       "displayNameI18n": {
         "ko": "Claude Opus 5"
@@ -9273,6 +9317,10 @@
             {
               "value": "standard_only",
               "label": "Standard only"
+            },
+            {
+              "value": "batch",
+              "label": "Batch"
             }
           ],
           "mapsTo": {
@@ -9418,8 +9466,8 @@
     },
     "anthropic:opus-55": {
       "id": "anthropic:opus-55",
-      "version": 2,
-      "updatedAt": 1792577393000,
+      "version": 3,
+      "updatedAt": 1796645661777,
       "displayName": "Claude Opus 5.5",
       "displayNameI18n": {
         "ko": "Claude Opus 5.5"
@@ -9571,6 +9619,10 @@
             {
               "value": "standard_only",
               "label": "Standard only"
+            },
+            {
+              "value": "batch",
+              "label": "Batch"
             }
           ],
           "mapsTo": {
@@ -9717,8 +9769,8 @@
     },
     "anthropic:sonnet-4": {
       "id": "anthropic:sonnet-4",
-      "version": 2,
-      "updatedAt": 1786685377000,
+      "version": 3,
+      "updatedAt": 1796645661777,
       "displayName": "Claude Sonnet 4",
       "displayNameI18n": {
         "ko": "Claude Sonnet 4"
@@ -9869,6 +9921,10 @@
             {
               "value": "standard_only",
               "label": "Standard only"
+            },
+            {
+              "value": "batch",
+              "label": "Batch"
             }
           ],
           "mapsTo": {
@@ -10039,8 +10095,8 @@
     },
     "anthropic:sonnet-45": {
       "id": "anthropic:sonnet-45",
-      "version": 2,
-      "updatedAt": 1795078641125,
+      "version": 3,
+      "updatedAt": 1796645661777,
       "displayName": "Claude Sonnet 4.5",
       "displayNameI18n": {
         "ko": "Claude Sonnet 4.5"
@@ -10191,6 +10247,10 @@
             {
               "value": "standard_only",
               "label": "Standard only"
+            },
+            {
+              "value": "batch",
+              "label": "Batch"
             }
           ],
           "mapsTo": {
@@ -10364,8 +10424,8 @@
     },
     "anthropic:sonnet-46": {
       "id": "anthropic:sonnet-46",
-      "version": 1,
-      "updatedAt": 1780592606461,
+      "version": 2,
+      "updatedAt": 1796645661777,
       "displayName": "Claude Sonnet 4.6",
       "displayNameI18n": {
         "ko": "Claude Sonnet 4.6"
@@ -10485,6 +10545,10 @@
             {
               "value": "standard_only",
               "label": "Standard only"
+            },
+            {
+              "value": "batch",
+              "label": "Batch"
             }
           ],
           "mapsTo": {
@@ -10622,8 +10686,8 @@
     },
     "anthropic:sonnet-5": {
       "id": "anthropic:sonnet-5",
-      "version": 2,
-      "updatedAt": 1792577393000,
+      "version": 3,
+      "updatedAt": 1796645661777,
       "displayName": "Claude Sonnet 5",
       "displayNameI18n": {
         "ko": "Claude Sonnet 5"
@@ -10771,6 +10835,10 @@
             {
               "value": "standard_only",
               "label": "Standard only"
+            },
+            {
+              "value": "batch",
+              "label": "Batch"
             }
           ],
           "mapsTo": {
@@ -10916,8 +10984,8 @@
     },
     "anthropic:sonnet-55": {
       "id": "anthropic:sonnet-55",
-      "version": 2,
-      "updatedAt": 1792577393000,
+      "version": 3,
+      "updatedAt": 1796645661777,
       "displayName": "Claude Sonnet 5.5",
       "displayNameI18n": {
         "ko": "Claude Sonnet 5.5"
@@ -11065,6 +11133,10 @@
             {
               "value": "standard_only",
               "label": "Standard only"
+            },
+            {
+              "value": "batch",
+              "label": "Batch"
             }
           ],
           "mapsTo": {
@@ -52297,24 +52369,24 @@
     "wellspring": "5587ece284930f761cd40627e8d1d21b3e1850c0a8065111fa9814df626b4dfc"
   },
   "profileHashes": {
-    "anthropic:fable-5": "733cfc7360718cfa38f1cc9ff2156176016e83b7ef8fc04aa28da49caecd51c6",
-    "anthropic:fable-51": "29a63ae5f389739f46cda43af6a613518cb9b42d156216696602b30ba047d216",
-    "anthropic:fable-52": "090d68c1f414b79ecaaac6a3124a3d221f14b386613bf96d4fb551ba80a345dd",
-    "anthropic:haiku-45": "235d37e91f1b7ae6cad183946a013d27ef9843d035560ff2f996d21bb0593d65",
-    "anthropic:haiku-55": "87ee9e3bc5c52208f04029b467aa97e90cd64bb78f9363aa8e6843f9c992aa29",
-    "anthropic:opus-4": "82feacbf39d74714820155752987153371f99d6318621a1896440699e4bf329d",
-    "anthropic:opus-41": "b0c3086804bcbd2b918d11641caed9f9ac02cbbac1248a46897ead68115a708c",
-    "anthropic:opus-45": "dba357d927a96d2b14d960f35cc8ee248705c1fb47f863b08dd2e7e104764dfc",
-    "anthropic:opus-46": "bc365f4691f8437253603d5d899bd8df859e692505449d1c19fa01f13e24e42b",
-    "anthropic:opus-47": "552303b47dfcde7490a66ffc3fd7dd04271dda694d0c8f6e23c5b18fc2bcbaef",
-    "anthropic:opus-48": "932c0578592bc8951eb44588f0f6df1732e4b697755c104532ef8af150401994",
-    "anthropic:opus-5": "1c20200b31d8b5c91e51e252ea1229768288b0d0ae45623992a163243adc39a3",
-    "anthropic:opus-55": "979067e52774e5468a0d39d76207eab877bbb636c832b473b47d94ff93f829a0",
-    "anthropic:sonnet-4": "f5cecf916be7c435b754528b370e30b90ce491d8f069b011b7b4037151f2072d",
-    "anthropic:sonnet-45": "0ae3ee0fc3e9edc7932b77f76f9831f83f49072dc73a0c48d46a2e82fa6ce420",
-    "anthropic:sonnet-46": "619d57b44a4144274c892436461f8de3441ea33b622c1caac9fce7d797bb3c65",
-    "anthropic:sonnet-5": "aa0b0eb7416b8db99cce758d778cb41a49c005e4ce65112add34c4a6c00bb8ea",
-    "anthropic:sonnet-55": "effb9aee69ee53088efce66d397a88391f5b49c1daace442f67c68bb2fb90577",
+    "anthropic:fable-5": "a453316572fad563711cccbcdecb79afe223afff7bad16a338ef4059e0953f3a",
+    "anthropic:fable-51": "bb0bf1599e7484528bf467b9e6acb7bb08144cadb5ede75ddeb2915e01b3f9da",
+    "anthropic:fable-52": "eb480f5a0a851b56916833618a7bffc981212780f4687971bbe0c957fa79e568",
+    "anthropic:haiku-45": "a41dcc6326e7e864c8fa7d73aefe4dbc7f91b16a9ffd04bcc322a7af37b2afc2",
+    "anthropic:haiku-55": "0be60953756ce2a82ca875604ace9f391b286762e360076b69958ae1971052ca",
+    "anthropic:opus-4": "f86f729f62b29e8c80ed55e6e53a608c4b060ec6a29e184b5a97e7752715765c",
+    "anthropic:opus-41": "284d9eb96cea645725a9c134fdad1ff12b8c8eafb6536a4a0fa67a7f223a3a98",
+    "anthropic:opus-45": "de58cf3fd9e2fe2b063dd1eef919147baaed75a63dea60e6fa0960c80f28f8ef",
+    "anthropic:opus-46": "f164d48bca238a36ad8ec79e144b79a3939023f2b416aa8284cf6dc5f73542b0",
+    "anthropic:opus-47": "c7e2dd63d2e9b36fadf76de00438e4aba8c290d1483e08a5b55e99ea1fd7e197",
+    "anthropic:opus-48": "5df660ef8bdc1b6efe2f444109fb2f6cea83403370bbdb2e1131a4a39a0f0f2b",
+    "anthropic:opus-5": "93a992151c61ba113f33635f59998bb5c0d6ec14b3b37ce073c7073ab581e6b6",
+    "anthropic:opus-55": "98fb835850994926e4e6837f1172c3be4f83bffe04dc7ab257fa509301005f83",
+    "anthropic:sonnet-4": "a80d7ff2fd086b05adab08c3c68617b8ad5de8bebf81d5f40593ba6b030b8b73",
+    "anthropic:sonnet-45": "7c712919c44c71149877a8ac2dc66ca3935064c16dbd8b437349df4e9d2cf57d",
+    "anthropic:sonnet-46": "fc3ab0682dc26b8e40ddacc7c75d462dc3081bcf809d327c9bed7215fb6d8fb4",
+    "anthropic:sonnet-5": "b3a4ee5ae146e1299f57c1fddc2f1f891d5959251921ebc175496d4565f062e8",
+    "anthropic:sonnet-55": "9fd001139f26ec01d32542aad7e70f082b584e07e923fa6b4b067c41cc13b67a",
     "anthropic-compatible:custom-noauth": "f583a85c0ddf30f54659f6021224a33239c16c0d9318922b181b13c9419f1881",
     "anthropic-compatible:custom": "b72b306b27f1c51bf429ccd702f73e6ee7cd32165e0a6a97f9e6a11e12a608c9",
     "bedrock:openai-compatible": "e4317519ab87ec59c35173a7d4c242f0753ac9ffaf0ed54aad626cb6bb57fed1",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "hash": "918d2ef1363fae22761f835f6cf31f0377e30009cfbb5b43442c6ce8877838f3",
+  "hash": "edce21ab6803f03a08bf9dad7e0a72255acd450b3dc2cfbb82a95b595ef7557e",
   "baseProviders": [
     {
       "id": "anthropic-compatible",
@@ -117,92 +117,92 @@
     {
       "id": "anthropic:fable-5",
       "url": "profiles/anthropic/fable-5.json",
-      "hash": "733cfc7360718cfa38f1cc9ff2156176016e83b7ef8fc04aa28da49caecd51c6"
+      "hash": "a453316572fad563711cccbcdecb79afe223afff7bad16a338ef4059e0953f3a"
     },
     {
       "id": "anthropic:fable-51",
       "url": "profiles/anthropic/fable-51.json",
-      "hash": "29a63ae5f389739f46cda43af6a613518cb9b42d156216696602b30ba047d216"
+      "hash": "bb0bf1599e7484528bf467b9e6acb7bb08144cadb5ede75ddeb2915e01b3f9da"
     },
     {
       "id": "anthropic:fable-52",
       "url": "profiles/anthropic/fable-52.json",
-      "hash": "090d68c1f414b79ecaaac6a3124a3d221f14b386613bf96d4fb551ba80a345dd"
+      "hash": "eb480f5a0a851b56916833618a7bffc981212780f4687971bbe0c957fa79e568"
     },
     {
       "id": "anthropic:haiku-45",
       "url": "profiles/anthropic/haiku-45.json",
-      "hash": "235d37e91f1b7ae6cad183946a013d27ef9843d035560ff2f996d21bb0593d65"
+      "hash": "a41dcc6326e7e864c8fa7d73aefe4dbc7f91b16a9ffd04bcc322a7af37b2afc2"
     },
     {
       "id": "anthropic:haiku-55",
       "url": "profiles/anthropic/haiku-55.json",
-      "hash": "87ee9e3bc5c52208f04029b467aa97e90cd64bb78f9363aa8e6843f9c992aa29"
+      "hash": "0be60953756ce2a82ca875604ace9f391b286762e360076b69958ae1971052ca"
     },
     {
       "id": "anthropic:opus-4",
       "url": "profiles/anthropic/opus-4.json",
-      "hash": "82feacbf39d74714820155752987153371f99d6318621a1896440699e4bf329d"
+      "hash": "f86f729f62b29e8c80ed55e6e53a608c4b060ec6a29e184b5a97e7752715765c"
     },
     {
       "id": "anthropic:opus-41",
       "url": "profiles/anthropic/opus-41.json",
-      "hash": "b0c3086804bcbd2b918d11641caed9f9ac02cbbac1248a46897ead68115a708c"
+      "hash": "284d9eb96cea645725a9c134fdad1ff12b8c8eafb6536a4a0fa67a7f223a3a98"
     },
     {
       "id": "anthropic:opus-45",
       "url": "profiles/anthropic/opus-45.json",
-      "hash": "dba357d927a96d2b14d960f35cc8ee248705c1fb47f863b08dd2e7e104764dfc"
+      "hash": "de58cf3fd9e2fe2b063dd1eef919147baaed75a63dea60e6fa0960c80f28f8ef"
     },
     {
       "id": "anthropic:opus-46",
       "url": "profiles/anthropic/opus-46.json",
-      "hash": "bc365f4691f8437253603d5d899bd8df859e692505449d1c19fa01f13e24e42b"
+      "hash": "f164d48bca238a36ad8ec79e144b79a3939023f2b416aa8284cf6dc5f73542b0"
     },
     {
       "id": "anthropic:opus-47",
       "url": "profiles/anthropic/opus-47.json",
-      "hash": "552303b47dfcde7490a66ffc3fd7dd04271dda694d0c8f6e23c5b18fc2bcbaef"
+      "hash": "c7e2dd63d2e9b36fadf76de00438e4aba8c290d1483e08a5b55e99ea1fd7e197"
     },
     {
       "id": "anthropic:opus-48",
       "url": "profiles/anthropic/opus-48.json",
-      "hash": "932c0578592bc8951eb44588f0f6df1732e4b697755c104532ef8af150401994"
+      "hash": "5df660ef8bdc1b6efe2f444109fb2f6cea83403370bbdb2e1131a4a39a0f0f2b"
     },
     {
       "id": "anthropic:opus-5",
       "url": "profiles/anthropic/opus-5.json",
-      "hash": "1c20200b31d8b5c91e51e252ea1229768288b0d0ae45623992a163243adc39a3"
+      "hash": "93a992151c61ba113f33635f59998bb5c0d6ec14b3b37ce073c7073ab581e6b6"
     },
     {
       "id": "anthropic:opus-55",
       "url": "profiles/anthropic/opus-55.json",
-      "hash": "979067e52774e5468a0d39d76207eab877bbb636c832b473b47d94ff93f829a0"
+      "hash": "98fb835850994926e4e6837f1172c3be4f83bffe04dc7ab257fa509301005f83"
     },
     {
       "id": "anthropic:sonnet-4",
       "url": "profiles/anthropic/sonnet-4.json",
-      "hash": "f5cecf916be7c435b754528b370e30b90ce491d8f069b011b7b4037151f2072d"
+      "hash": "a80d7ff2fd086b05adab08c3c68617b8ad5de8bebf81d5f40593ba6b030b8b73"
     },
     {
       "id": "anthropic:sonnet-45",
       "url": "profiles/anthropic/sonnet-45.json",
-      "hash": "0ae3ee0fc3e9edc7932b77f76f9831f83f49072dc73a0c48d46a2e82fa6ce420"
+      "hash": "7c712919c44c71149877a8ac2dc66ca3935064c16dbd8b437349df4e9d2cf57d"
     },
     {
       "id": "anthropic:sonnet-46",
       "url": "profiles/anthropic/sonnet-46.json",
-      "hash": "619d57b44a4144274c892436461f8de3441ea33b622c1caac9fce7d797bb3c65"
+      "hash": "fc3ab0682dc26b8e40ddacc7c75d462dc3081bcf809d327c9bed7215fb6d8fb4"
     },
     {
       "id": "anthropic:sonnet-5",
       "url": "profiles/anthropic/sonnet-5.json",
-      "hash": "aa0b0eb7416b8db99cce758d778cb41a49c005e4ce65112add34c4a6c00bb8ea"
+      "hash": "b3a4ee5ae146e1299f57c1fddc2f1f891d5959251921ebc175496d4565f062e8"
     },
     {
       "id": "anthropic:sonnet-55",
       "url": "profiles/anthropic/sonnet-55.json",
-      "hash": "effb9aee69ee53088efce66d397a88391f5b49c1daace442f67c68bb2fb90577"
+      "hash": "9fd001139f26ec01d32542aad7e70f082b584e07e923fa6b4b067c41cc13b67a"
     },
     {
       "id": "anthropic-compatible:custom-noauth",

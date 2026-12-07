@@ -1,7 +1,7 @@
 {
   "id": "anthropic:haiku-45",
-  "version": 1,
-  "updatedAt": 1780592606461,
+  "version": 2,
+  "updatedAt": 1796645661777,
   "displayName": "Claude Haiku 4.5",
   "displayNameI18n": {
     "ko": "Claude Haiku 4.5"
@@ -151,6 +151,10 @@
         {
           "value": "standard_only",
           "label": "Standard only"
+        },
+        {
+          "value": "batch",
+          "label": "Batch"
         }
       ],
       "mapsTo": {

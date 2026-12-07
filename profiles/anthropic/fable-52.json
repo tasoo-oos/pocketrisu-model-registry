@@ -1,7 +1,7 @@
 {
   "id": "anthropic:fable-52",
-  "version": 1,
-  "updatedAt": 1795078641125,
+  "version": 2,
+  "updatedAt": 1796645661777,
   "displayName": "Claude Fable 5.2",
   "displayNameI18n": {
     "ko": "Claude Fable 5.2"
@@ -154,6 +154,10 @@
         {
           "value": "standard_only",
           "label": "Standard only"
+        },
+        {
+          "value": "batch",
+          "label": "Batch"
         }
       ],
       "mapsTo": {

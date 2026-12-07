@@ -1,7 +1,7 @@
 {
   "id": "anthropic:sonnet-45",
-  "version": 2,
-  "updatedAt": 1795078641125,
+  "version": 3,
+  "updatedAt": 1796645661777,
   "displayName": "Claude Sonnet 4.5",
   "displayNameI18n": {
     "ko": "Claude Sonnet 4.5"
@@ -152,6 +152,10 @@
         {
           "value": "standard_only",
           "label": "Standard only"
+        },
+        {
+          "value": "batch",
+          "label": "Batch"
         }
       ],
       "mapsTo": {
